@@ -4,7 +4,8 @@ An end-to-end machine learning pipeline that predicts customer churn for a telec
 served via a REST API.
 
 ## Live Demo
-🔗 _Coming soon (deploying to Render)_
+https://telco-churn-ml-pipeline.onrender.com/docs
+
 
 ## Tech Stack
 - **Model**: XGBoost classifier with scikit-learn preprocessing pipeline
